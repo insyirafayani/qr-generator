@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# QR Generator React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Deskripsi
 
-## Available Scripts
+QR Generator React adalah aplikasi web untuk membuat berbagai jenis QR Code secara cepat dan interaktif.
 
-In the project directory, you can run:
+Aplikasi ini mendukung beberapa jenis QR Code:
 
-### `npm start`
+* Website URL
+* Payment
+* Form Pendaftaran
+* WhatsApp
+* Email
+* Text Bebas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Setiap QR Code dapat dipindai menggunakan kamera smartphone dan akan langsung mengarahkan pengguna sesuai jenis QR yang dipilih.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Teknologi yang Digunakan
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* React JS
+* JavaScript
+* Bootstrap 5
+* PHP
+* MySQL
+* QRCode React Library
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Fitur Utama
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Generate QR Code realtime
+* Placeholder input dinamis sesuai jenis QR
+* Integrasi database MySQL
+* Penyimpanan histori QR Code
+* Tampilan responsive modern
+* Mendukung scan kamera smartphone
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Struktur Project
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```txt
+qr-generator-react/
+├── src/
+│   ├── App.js
+│   └── index.js
+├── public/
+├── package.json
+└── README.md
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Instalasi
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 1. Clone repository
 
-## Learn More
+```bash
+git clone https://github.com/insyirafayani/qr-generator.git
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 2. Masuk folder project
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+cd qr-generator-react
+```
 
-### Code Splitting
+### 3. Install dependency
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+npm install
+```
 
-### Analyzing the Bundle Size
+### 4. Jalankan React
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm start
+```
 
-### Making a Progressive Web App
+Akses di browser:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```txt
+http://localhost:3000
+```
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Menjalankan Backend PHP
 
-### Deployment
+Pastikan Laragon aktif lalu buka:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```txt
+http://localhost/qr-api
+```
 
-### `npm run build` fails to minify
+Database:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```txt
+qr_generator
+```
+
+---
+
+## Cara Penggunaan
+
+1. Pilih jenis QR
+2. Masukkan data sesuai kebutuhan
+3. Klik Generate QR
+4. QR otomatis muncul
+5. Data tersimpan ke database
+6. Scan menggunakan smartphone
+
+---
+
+## Author
+
+**Insyira Fayani**
+**A3**
+
+Project tugas kampus berbasis React + PHP + MySQL.
